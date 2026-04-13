@@ -1,0 +1,11 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="twentyGrad" x1="52" y1="62" x2="196" y2="196" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF2D78"/>
+      <stop offset="1" stop-color="#00E5FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M62 88L102 62V194H76V102L62 110V88Z" fill="white"/>
+  <path d="M122 92C122 75.4315 135.431 62 152 62H170C186.569 62 200 75.4315 200 92V104C200 119.5 190.26 130.415 176.715 136.125L150.506 147.18C144.999 149.503 141.401 154.9 141.401 160.878V170H200V194H117V160.878C117 145.282 126.396 131.287 140.935 125.154L167.145 114.098C171.512 112.256 174 108.796 174 104V92C174 89.7909 172.209 88 170 88H152C149.791 88 148 89.7909 148 92V104H122V92Z" fill="url(#twentyGrad)"/>
+  <path d="M84 218H176" stroke="url(#twentyGrad)" stroke-width="12" stroke-linecap="round"/>
+</svg>

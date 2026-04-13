@@ -1,0 +1,10 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="supabaseGrad" x1="88" y1="54" x2="188" y2="210" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3ECF8E"/>
+      <stop offset="1" stop-color="#00E5FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M160.785 44H102.869C93.5154 44 88.2713 54.7067 93.9626 62.1271L147.593 132.035L92.2226 205.637C86.5305 213.058 91.7751 223.766 101.13 223.766H159.046C163.907 223.766 168.456 221.397 171.288 217.42L223.425 144.28C227.203 138.977 227.203 131.789 223.425 126.485L170.942 52.3464C168.111 48.3699 163.561 46 158.701 46L160.785 44Z" fill="url(#supabaseGrad)"/>
+  <path d="M124 74L176 146H146L94 74H124Z" fill="white" opacity="0.92"/>
+</svg>

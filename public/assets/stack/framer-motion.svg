@@ -1,0 +1,13 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="framerGrad" x1="72" y1="52" x2="188" y2="198" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7B5CFF"/>
+      <stop offset="1" stop-color="#00E5FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M76 52H180L148 84H108L76 52Z" fill="white"/>
+  <path d="M76 52H148L108 92H76V52Z" fill="url(#framerGrad)"/>
+  <path d="M76 100H148L108 140H76V100Z" fill="white"/>
+  <path d="M76 148H108V204L76 172V148Z" fill="url(#framerGrad)"/>
+  <path d="M116 100H180L140 140H116V100Z" fill="#FF2D78"/>
+</svg>
